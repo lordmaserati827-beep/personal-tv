@@ -1,0 +1,16 @@
+{
+  "name": "personal-tv-prototype",
+  "version": "0.1.1",
+  "description": "Personal TV - self-contained TizenBrew compatibility prototype",
+  "packageType": "app",
+  "appName": "Personal TV",
+  "appPath": "index.html",
+  "keys": [
+    "MediaPlayPause",
+    "MediaPlay",
+    "MediaPause",
+    "ChannelUp",
+    "ChannelDown"
+  ],
+  "private": true
+}
