@@ -1,7 +1,7 @@
 {
   "name": "personal-tv-prototype",
-  "version": "0.1.1",
-  "description": "Personal TV - self-contained TizenBrew compatibility prototype",
+  "version": "0.1.2",
+  "description": "Personal TV - remote library navigation and YouTube compatibility test",
   "packageType": "app",
   "appName": "Personal TV",
   "appPath": "index.html",
